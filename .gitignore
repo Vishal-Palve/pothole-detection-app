@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large data and models
+*.mp4
+*.pt
+
+# Logs and runs
+runs/
